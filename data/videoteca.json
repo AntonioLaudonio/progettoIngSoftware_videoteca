@@ -1,0 +1,25 @@
+[ {
+  "id" : "a72c936d-0eb3-4806-8b05-2ee13ecd20d2",
+  "titolo" : "grfews",
+  "regista" : "fed",
+  "annoUscita" : 2000,
+  "genere" : "DOCUMENTARIO",
+  "valutazione" : 3,
+  "statoVisione" : "DA_VEDERE"
+}, {
+  "id" : "9dd7868c-b15f-4291-a7eb-9e884f63b37e",
+  "titolo" : "fewdsq",
+  "regista" : "rfedw",
+  "annoUscita" : 2001,
+  "genere" : "ROMANTICO",
+  "valutazione" : 2,
+  "statoVisione" : "DA_VEDERE"
+}, {
+  "id" : "7cc73b2a-b775-4361-9221-4da99d77ff16",
+  "titolo" : "bcv",
+  "regista" : "hgf",
+  "annoUscita" : 2003,
+  "genere" : "SCI_FI",
+  "valutazione" : 3,
+  "statoVisione" : "DA_VEDERE"
+} ]

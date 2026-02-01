@@ -1,0 +1,5 @@
+package com.videoteca.domain;
+
+public enum Genere {
+    AZIONE, DRAMMATICO, COMMEDIA, THRILLER, HORROR, SCI_FI, ROMANTICO, ANIMAZIONE, DOCUMENTARIO, ALTRO
+}

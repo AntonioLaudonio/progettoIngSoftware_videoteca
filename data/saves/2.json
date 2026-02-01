@@ -1,0 +1,25 @@
+[ {
+  "id" : "47dc524a-eb39-499d-965e-f465a90180d8",
+  "titolo" : "Aaaaab",
+  "regista" : "aaaaa2003",
+  "annoUscita" : 2003,
+  "genere" : "HORROR",
+  "valutazione" : 4,
+  "statoVisione" : "IN_VISIONE"
+}, {
+  "id" : "a72c936d-0eb3-4806-8b05-2ee13ecd20d2",
+  "titolo" : "grfews",
+  "regista" : "fed",
+  "annoUscita" : 2000,
+  "genere" : "DOCUMENTARIO",
+  "valutazione" : 3,
+  "statoVisione" : "DA_VEDERE"
+}, {
+  "id" : "9dd7868c-b15f-4291-a7eb-9e884f63b37e",
+  "titolo" : "fewdsq",
+  "regista" : "rfedw",
+  "annoUscita" : 2001,
+  "genere" : "ROMANTICO",
+  "valutazione" : 2,
+  "statoVisione" : "DA_VEDERE"
+} ]
